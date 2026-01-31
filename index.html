@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="modal" id="editModal">
+        <div class="modal__box">
+            <h3>Edit Task</h3>
+            <input id="modalInput" placeholder="any changes ??" type="text" />
+            <div class="modal__actions">
+                <button id="saveBtn">Save</button>
+                <button id="cancelBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="container__heading">Task Manager</div>
+
+        <div class="container__input">
+            <input type="text" placeholder="Add some task......." name="input" class="container__input--text">
+            <button  class="container__input--button">ADD</button>
+        </div>
+
+        <div class="container__status">
+            <button id="alltask" class="container__status--button">All Task</button>
+            <button id="completed" class="container__status--button">Completed</button>
+            <button id="pending" class="container__status--button">Pending</button>
+        </div>
+
+        <div class="container__displaycard">
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
